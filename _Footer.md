@@ -1,0 +1,1 @@
+This document is maintained and developed for educational purposes
