@@ -1,1 +1,1 @@
-This document is maintained and developed for educational purposes
+This document is aimed to be a thesis of some sort for my own and others educational purposes
