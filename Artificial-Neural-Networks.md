@@ -4,3 +4,4 @@ It derives its roots from the structure of biological neural networks that const
 
 Neural networks are usually visualized as connections of neurons in layers and 
 are constructed by linear systems of them in purpose to perform specific cognitive tasks.
+
