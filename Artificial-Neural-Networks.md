@@ -2,5 +2,16 @@
 An Artificial Neural Network is one of many computation model forms that lie on machine learning.
 It derives its roots from the structure of biological neural networks that constitute animal brains.
 
-Neural networks are used to perform specific cognitive tasks. They are usually visualized as connections of neurons in layers which are linear systems.
+Neural networks are used to perform specific cognitive tasks. They are usually visualized as connections of neurons in layers which are implemented in linear systems.
+
+Let there be a network structure with three layers:
+ - an input layer (green)
+ - one hidden layer (blue)
+ - an output layer (yellow)
+
+Each layer has also unique amount of neurons in it. 
+In this case, there are two input neurons, five neurons in hidden layer and an output neuron.  
+![neural_net]
+
+[neural_net]: https://upload.wikimedia.org/wikipedia/commons/3/3c/Neuralnetwork.png
 
