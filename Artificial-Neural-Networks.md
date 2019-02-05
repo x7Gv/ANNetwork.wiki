@@ -13,7 +13,10 @@ Each layer has also unique amount of neurons in it.
 In this case, there are two input neurons, five neurons in hidden layer and an output neuron.  
 ![neural_net]
 
-[neural_net]: https://upload.wikimedia.org/wikipedia/commons/3/3c/Neuralnetwork.png
-
 Some models of neural networks might also have a specific type of neuron called "bias neuron".
+
+![weighted_sum]
+
+[neural_net]: https://upload.wikimedia.org/wikipedia/commons/3/3c/Neuralnetwork.png
+[weighted_sum]: http://chart.googleapis.com/chart?cht=tx&chl=\sum_i^n%20w_i\cdot%20x_i
 
