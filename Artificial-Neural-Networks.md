@@ -15,3 +15,5 @@ In this case, there are two input neurons, five neurons in hidden layer and an o
 
 [neural_net]: https://upload.wikimedia.org/wikipedia/commons/3/3c/Neuralnetwork.png
 
+Some models of neural networks might also have a specific type of neuron called "bias neuron".
+
