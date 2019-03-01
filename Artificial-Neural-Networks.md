@@ -6,7 +6,7 @@ Neural networks are used to perform specific cognitive tasks. They are usually v
 
 Let there be a network structure with three layers:
  - an input layer (green)
- - one hidden layer (blue)
+ - a hidden layer (blue)
  - an output layer (yellow)
 
 Each layer has also unique amount of neurons in it. 
@@ -14,9 +14,13 @@ In this case, there are two input neurons, five neurons in hidden layer and an o
 ![neural_net]
 
 Some models of neural networks might also have a specific type of neuron called "bias neuron",
-which helps on shifting the activation of network from side to side
+which helps on shifting the activation of neuron from side to side.
 
-![weighted_sum]
+## Introduction
+Neural networks can be thought as a one kind of function. The network takes an input as a vector,
+the layers modify it depending on the trained weights and biases matrices and finally it spits out an output as an activation of output neurons as a vector.
+
+
 
 [neural_net]: https://upload.wikimedia.org/wikipedia/commons/3/3c/Neuralnetwork.png
 [weighted_sum]: http://chart.googleapis.com/chart?cht=tx&chl=\sum_i^n%20w_i\cdot%20x_i
