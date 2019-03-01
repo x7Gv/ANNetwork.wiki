@@ -20,8 +20,14 @@ which helps on shifting the activation of neuron from side to side.
 Neural networks can be thought as a function. The network takes an input as a vector,
 the layers modify it depending on the trained weight and bias matrices and finally it spits out an output as an activation of output neurons as a vector.
 
+To understand how this function "functions", it is necessary to lay down the foundational mathematics of it.
+First, there is a neuron. Neuron can be thought as a single element *n* in layers.</br>
+### 3-dimensional vector constructed from input neurons. 
+![neuron_vector_1]
+
 
 
 [neural_net]: https://upload.wikimedia.org/wikipedia/commons/3/3c/Neuralnetwork.png
 [weighted_sum]: http://chart.googleapis.com/chart?cht=tx&chl=\sum_i^n%20w_i\cdot%20x_i
+[neuron_vector_1]: http://chart.googleapis.com/chart?cht=tx&chl=\begin{bmatrix}n_1\\n_2\\n_3\end{bmatrix}
 
