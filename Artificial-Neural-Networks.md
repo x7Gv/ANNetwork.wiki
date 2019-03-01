@@ -17,7 +17,7 @@ Some models of neural networks might also have a specific type of neuron called 
 which helps on shifting the activation of neuron from side to side.
 
 ## Introduction
-Neural networks can be thought as a one kind of function. The network takes an input as a vector,
+Neural networks can be thought as a function. The network takes an input as a vector,
 the layers modify it depending on the trained weight and bias matrices and finally it spits out an output as an activation of output neurons as a vector.
 
 
