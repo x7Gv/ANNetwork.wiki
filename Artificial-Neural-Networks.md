@@ -1,4 +1,4 @@
-## Abstraction
+## Abstract
 An Artificial Neural Network is one of many computation model forms that lie on machine learning.
 It derives its roots from the structure of biological neural networks that constitute animal brains.
 
