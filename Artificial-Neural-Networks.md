@@ -22,7 +22,7 @@ the layers modify it depending on the trained weight and bias matrices and final
 
 To understand how this function "functions", it is necessary to lay down the foundational mathematics of it.
 First, there is a neuron. Neuron can be thought as a single element *n* in layers.</br>
-** 3-dimensional vector constructed from input neurons. ** 
+**3-dimensional vector constructed from input neurons.** 
 ![neuron_vector_1]
 
 
